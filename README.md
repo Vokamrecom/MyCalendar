@@ -115,4 +115,3 @@ React, TypeScript, Vite, Express и `fast-xml-parser` для RSS. Тесты л�
 
 Файл [docs/ai-history.md](docs/ai-history.md). Журнал правок — [log.mdc](log.mdc).
 
-Файл «СНАЧАЛА_ПРОЧИТАЙТЕ.md» в каталоге проекта не найден. Состав решения собран по тексту тестового задания: репозиторий, README, скриншоты и история работы с AI.
